@@ -1,0 +1,766 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EliteHomes - Find Your Dream Home</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg bg-white sticky-top">
+        <div class="container-fluid px-4 px-lg-5">
+            <a class="navbar-brand" href="#home">EliteHomes</a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarContent" aria-controls="navbarContent"
+                aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarContent">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#properties" data-bs-toggle="dropdown">Properties</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#properties">Featured Properties</a></li>
+                            <li><a class="dropdown-item" href="#types">Property Types</a></li>
+                            <li><a class="dropdown-item" href="#locations">Popular Locations</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#testimonials">Testimonials</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#faq">FAQ</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="home">
+        <div class="container">
+            <div class="hero-content text-center">
+                <h1>Find Your Dream Home</h1>
+                <p>
+                    Discover exceptional properties in prime locations. From modern condos to<br class="d-none d-md-block">
+                    luxury estates, we help you find the perfect place to call home.
+                </p>
+
+                <div class="search-box">
+                    <form>
+                        <div class="row g-3">
+                            <div class="col-lg-5 col-md-6">
+                                <label for="locationSearch">Location</label>
+                                <div class="input-group">
+                                    <span class="input-group-text"><i class="bi bi-geo-alt-fill"></i></span>
+                                    <input id="locationSearch" type="text" class="form-control"
+                                        placeholder="Enter city, neighborhood, or ZIP code">
+                                </div>
+                            </div>
+
+                            <div class="col-lg-2 col-md-6">
+                                <label for="propertyType">Property Type</label>
+                                <select id="propertyType" class="form-select">
+                                    <option>All Types</option>
+                                    <option>House</option>
+                                    <option>Apartment</option>
+                                    <option>Villa</option>
+                                    <option>Condo</option>
+                                </select>
+                            </div>
+
+                            <div class="col-lg-3 col-md-6">
+                                <label for="priceRange">Price Range</label>
+                                <select id="priceRange" class="form-select">
+                                    <option>Any Price</option>
+                                    <option>Under $500K</option>
+                                    <option>$500K - $1M</option>
+                                    <option>$1M - $2M</option>
+                                    <option>Above $2M</option>
+                                </select>
+                            </div>
+
+                            <div class="col-lg-3 col-md-6">
+                                <label for="bedrooms">Bedrooms</label>
+                                <select id="bedrooms" class="form-select">
+                                    <option>Any</option>
+                                    <option>1+</option>
+                                    <option>2+</option>
+                                    <option>3+</option>
+                                    <option>4+</option>
+                                </select>
+                            </div>
+
+                            <div class="col-lg-3 col-md-6">
+                                <label for="bathrooms">Bathrooms</label>
+                                <select id="bathrooms" class="form-select">
+                                    <option>Any</option>
+                                    <option>1+</option>
+                                    <option>2+</option>
+                                    <option>3+</option>
+                                </select>
+                            </div>
+
+                            <div class="col-lg-3 col-md-6">
+                                <label for="minSqft">Min Sq Ft</label>
+                                <input id="minSqft" type="number" class="form-control" placeholder="1,000">
+                            </div>
+
+                            <div class="col-lg-3 col-md-6">
+                                <label for="maxSqft">Max Sq Ft</label>
+                                <input id="maxSqft" type="number" class="form-control" placeholder="5,000">
+                            </div>
+
+                            <div class="col-12">
+                                <button type="button" class="btn search-btn w-100">
+                                    <i class="bi bi-search me-2"></i>Search Properties
+                                </button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+
+                <div class="row stats-row">
+                    <div class="col-6 col-md-3"><h2>15,000+</h2><p>Active Listings</p></div>
+                    <div class="col-6 col-md-3"><h2>98%</h2><p>Client Satisfaction</p></div>
+                    <div class="col-6 col-md-3"><h2>500+</h2><p>Expert Agents</p></div>
+                    <div class="col-6 col-md-3"><h2>25</h2><p>Years Experience</p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Properties -->
+    <section class="section-padding" id="properties">
+        <div class="container">
+            <div class="section-heading text-center">
+                <span class="small-title">Premium Collection</span>
+                <h2>Featured Properties</h2>
+                <p>Discover our handpicked selection of premium properties in the most desirable locations</p>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="property-card">
+                        <div class="property-image">
+                            <img src="images/property1.png" alt="Modern luxury estate">
+                            <span class="property-badge">Featured</span>
+                            <span class="photo-count"><i class="bi bi-camera-fill"></i> 24 Photos</span>
+                            <span class="favorite"><i class="bi bi-heart-fill"></i></span>
+                        </div>
+                        <div class="property-info">
+                            <div class="price-row"><h3>$2,850,000</h3><span>Price per sq ft: $425</span></div>
+                            <p class="property-details">4 beds &nbsp;•&nbsp; 3.5 baths &nbsp;•&nbsp; 6,720 sqft</p>
+                            <h4>Modern Luxury Estate</h4>
+                            <p>1234 Beverly Hills Drive, Beverly Hills, CA 90210</p>
+                            <div class="agent-row">
+                                <span><img src="images/avatar-1.jpg" class="agent-avatar" alt="John Mitchell">John Mitchell</span>
+                                <button type="button" class="btn purple-outline">Schedule Tour</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="property-card">
+                        <div class="property-image">
+                            <img src="images/property2.png" alt="Downtown penthouse">
+                            <span class="property-badge new-badge">New Listing</span>
+                            <span class="photo-count"><i class="bi bi-camera-fill"></i> 18 Photos</span>
+                            <span class="favorite"><i class="bi bi-heart-fill"></i></span>
+                        </div>
+                        <div class="property-info">
+                            <div class="price-row"><h3>$1,425,000</h3><span>Price per sq ft: $650</span></div>
+                            <p class="property-details">3 beds &nbsp;•&nbsp; 2.5 baths &nbsp;•&nbsp; 2,192 sqft</p>
+                            <h4>Downtown Penthouse</h4>
+                            <p>789 Metropolitan Ave, New York, NY 10001</p>
+                            <div class="agent-row">
+                                <span><span class="agent-placeholder">ER</span>Emily Rodriguez</span>
+                                <button type="button" class="btn purple-outline">Schedule Tour</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="property-card">
+                        <div class="property-image">
+                            <img src="images/property3.png" alt="Family suburban home">
+                            <span class="property-badge drop-badge">Price Drop</span>
+                            <span class="photo-count"><i class="bi bi-camera-fill"></i> 32 Photos</span>
+                            <span class="favorite"><i class="bi bi-heart-fill"></i></span>
+                        </div>
+                        <div class="property-info">
+                            <div class="price-row"><h3>$875,000</h3><span class="old-price">$925,000</span></div>
+                            <p class="property-details">5 beds &nbsp;•&nbsp; 4 baths &nbsp;•&nbsp; 3,845 sqft</p>
+                            <h4>Family Suburban Home</h4>
+                            <p>456 Oak Tree Lane, Austin, TX 78701</p>
+                            <div class="agent-row">
+                                <span><img src="images/avatar-3.jpg" class="agent-avatar" alt="Michael Chen">Michael Chen</span>
+                                <button type="button" class="btn purple-outline">Schedule Tour</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-5">
+                <a href="#contact" class="btn main-btn">View All Properties <i class="bi bi-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+<!-- Our Services -->
+    <section class="section-padding services-section light-bg" id="services">
+        <div class="container">
+            <div class="section-heading text-center">
+                <span class="small-title">What We Offer</span>
+                <h2>Our Services</h2>
+                <p>Comprehensive real estate solutions tailored to your needs</p>
+            </div>
+
+            <div class="service-tabs" role="tablist" aria-label="Our services">
+                <button class="service-tab active" type="button" data-service="buying" role="tab" aria-selected="true">Buying</button>
+                <button class="service-tab" type="button" data-service="selling" role="tab" aria-selected="false">Selling</button>
+                <button class="service-tab" type="button" data-service="renting" role="tab" aria-selected="false">Renting</button>
+                <button class="service-tab" type="button" data-service="investing" role="tab" aria-selected="false">Investing</button>
+                <button class="service-tab" type="button" data-service="commercial" role="tab" aria-selected="false">Commercial</button>
+            </div>
+
+            <div class="service-panel">
+                <div class="service-copy">
+                    <span class="service-kicker">PERSONALIZED REAL ESTATE SOLUTIONS</span>
+                    <h3 id="serviceTitle">Home Buying Made Simple</h3>
+                    <p id="serviceDescription">Finding your dream home should be exciting, not overwhelming. Our experienced agents guide you through every step, from the first search to the moment you receive your keys.</p>
+
+                    <div class="service-features">
+                        <div class="service-feature">
+                            <span class="feature-icon"><i class="bi bi-search"></i></span>
+                            <div><h4 id="featureOneTitle">Personalized Property Search</h4><p id="featureOneText">We find homes that match your lifestyle, needs, and budget.</p></div>
+                        </div>
+                        <div class="service-feature">
+                            <span class="feature-icon"><i class="bi bi-shield-check"></i></span>
+                            <div><h4 id="featureTwoTitle">Expert Guidance</h4><p id="featureTwoText">Get clear advice and support throughout the buying process.</p></div>
+                        </div>
+                        <div class="service-feature">
+                            <span class="feature-icon"><i class="bi bi-key"></i></span>
+                            <div><h4 id="featureThreeTitle">Smooth Closing</h4><p id="featureThreeText">We make the final steps simple so you can enjoy your new home.</p></div>
+                        </div>
+                    </div>
+
+                    <a href="#contact" class="btn main-btn">Explore Buying <i class="bi bi-arrow-right"></i></a>
+                </div>
+
+                <div class="service-visual">
+                    <img src="images/fam.png" alt="Happy family in their new home">
+                    <div class="success-card">
+                        <strong>98%</strong>
+                        <span>Success Rate</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+     <!-- Testimonials -->
+    <section class="section-padding testimonials-section" id="testimonials">
+        <div class="container">
+            <div class="section-heading text-center">
+                <span class="small-title">Client Stories</span>
+                <h2>What Our Clients Say</h2>
+                <p>Hear from satisfied homeowners who found their dream properties with EliteHomes</p>
+            </div>
+
+            <div class="testimonial-slider">
+                <button class="testimonial-arrow" id="previousReview" type="button" aria-label="Previous review">
+                    <i class="bi bi-arrow-left"></i>
+                </button>
+
+                <div class="testimonial-featured">
+                    <div class="stars">★★★★★</div>
+                    <p id="reviewText">"EliteHomes made our home buying experience absolutely seamless. Their team helped us find the perfect family home."</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar" id="reviewerAvatar">
+    <img id="reviewerImage" src="images/avatar-1.jpg" alt="Client">
+    <span id="reviewerInitials" style="display: none;"></span>
+</div>
+                        <div>
+                            <h5 id="reviewerName">Jennifer &amp; Mark Thompson</h5>
+                            <span id="reviewerRole">Beverly Hills Homeowners</span>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="testimonial-arrow" id="nextReview" type="button" aria-label="Next review">
+                    <i class="bi bi-arrow-right"></i>
+                </button>
+            </div>
+
+            <div class="testimonial-dots" id="testimonialDots">
+                <button class="review-dot active" type="button" aria-label="Review 1"></button>
+                <button class="review-dot" type="button" aria-label="Review 2"></button>
+                <button class="review-dot" type="button" aria-label="Review 3"></button>
+                <button class="review-dot" type="button" aria-label="Review 4"></button>
+            </div>
+        </div>
+</section>
+
+
+ <!-- FAQ -->
+    <section class="section-padding light-bg" id="faq">
+        <div class="container">
+            <div class="section-heading text-center">
+                <span class="small-title">Help Center</span>
+                <h2>Frequently Asked Questions</h2>
+                <p>Get answers to the most common questions about real estate</p>
+            </div>
+
+            <div class="accordion" id="faqAccordion">
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                            How do I know if I'm ready to buy a home?
+                        </button>
+                    </h2>
+                    <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">You are ready when you have stable income, savings, and a clear idea of your budget. Our team can help you plan.</div>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                            What's the best time of year to sell my home?
+                        </button>
+                    </h2>
+                    <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">Spring and early summer are traditionally popular times, but local market conditions are also important.</div>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                            How much should I offer on a house?
+                        </button>
+                    </h2>
+                    <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">Your offer should depend on the property's condition, comparable sales, and your budget.</div>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">
+                            What are closing costs?
+                        </button>
+                    </h2>
+                    <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">Closing costs are additional fees related to completing a property purchase.</div>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5">
+                            Should I get a home inspection?
+                        </button>
+                    </h2>
+                    <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">Yes. A professional inspection can help identify issues before you buy a property.</div>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq6">
+                            How long does it take to buy or sell a home?
+                        </button>
+                    </h2>
+                    <div id="faq6" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">The timeline varies depending on the property, location, and market conditions.</div>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq7">
+                            What makes EliteHomes different?
+                        </button>
+                    </h2>
+                    <div id="faq7" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">We combine modern technology with personalized service and experienced real estate professionals.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+ <!-- Contact -->
+<section class="section-padding contact-section" id="contact">
+    <div class="container">
+
+        <div class="section-heading text-center">
+            <span class="small-title">Contact Us</span>
+            <h2>Get In Touch</h2>
+            <p>Ready to start your real estate journey? Our expert team is here to help you every step of the way</p>
+        </div>
+
+        <!-- Contact Cards -->
+        <div class="row g-3 contact-cards">
+
+            <div class="col-md-6 col-lg-3">
+                <div class="contact-card">
+                    <div class="contact-icon"><i class="bi bi-telephone-fill"></i></div>
+                    <h5>Call Us</h5>
+                    <p>Mon-Fri from 8am to 5pm</p>
+                    <a href="tel:+15551234567">+1 (555) 123-4567</a>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="contact-card">
+                    <div class="contact-icon"><i class="bi bi-envelope-fill"></i></div>
+                    <h5>Email Us</h5>
+                    <p>We'll respond within 24hrs</p>
+                    <a href="mailto:info@elitehomes.com">info@elitehomes.com</a>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="contact-card">
+                    <div class="contact-icon"><i class="bi bi-geo-alt-fill"></i></div>
+                    <h5>Visit Us</h5>
+                    <p>Come say hello</p>
+                    <span>Beverly Hills, CA</span>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="contact-card">
+                    <div class="contact-icon"><i class="bi bi-chat-dots-fill"></i></div>
+                    <h5>Live Chat</h5>
+                    <p>Available 24/7</p>
+                    <a href="#contactForm">Start chatting →</a>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Contact Details -->
+        <div class="row g-3 contact-main">
+
+            <div class="col-lg-4">
+
+                <div class="contact-information">
+                    <h4>Contact Information</h4>
+
+                    <div class="info-item">
+                        <i class="bi bi-geo-alt-fill"></i>
+                        <div>
+                            <h6>Address</h6>
+                            <p>1234 Luxury Boulevard<br>Beverly Hills, CA 90210</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <i class="bi bi-telephone-fill"></i>
+                        <div>
+                            <h6>Phone</h6>
+                            <p>+1 (555) 123-4567<br>+1 (555) 987-6543</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <i class="bi bi-envelope-fill"></i>
+                        <div>
+                            <h6>Email</h6>
+                            <p>info@elitehomes.com<br>support@elitehomes.com</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <i class="bi bi-clock-fill"></i>
+                        <div>
+                            <h6>Working Hours</h6>
+                            <p>Mon-Fri: 8:00 AM - 6:00 PM<br>Sat-Sun: 9:00 AM - 4:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-social">
+                    <h4>Connect With Us</h4>
+                    <p>Follow us on social media for updates and insights</p>
+
+                    <div class="social-links">
+                        <a href="#"><i class="bi bi-facebook"></i></a>
+                        <a href="#"><i class="bi bi-twitter"></i></a>
+                        <a href="#"><i class="bi bi-instagram"></i></a>
+                        <a href="#"><i class="bi bi-linkedin"></i></a>
+                        <a href="#"><i class="bi bi-youtube"></i></a>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="col-lg-8">
+                <form class="contact-form" id="contactForm">
+
+                    <h3>Send us a message</h3>
+                    <p>Fill out the form below and we'll get back to you as soon as possible</p>
+
+                    <div class="row g-3">
+
+                        <div class="col-md-6">
+                            <label>First Name <span>*</span></label>
+                            <input type="text" class="form-control" placeholder="John" required>
+                        </div>
+
+                        <div class="col-md-6">
+                            <label>Last Name <span>*</span></label>
+                            <input type="text" class="form-control" placeholder="Doe" required>
+                        </div>
+
+                        <div class="col-md-6">
+                            <label>Email Address <span>*</span></label>
+                            <input type="email" class="form-control" placeholder="john@example.com" required>
+                        </div>
+
+                        <div class="col-md-6">
+                            <label>Phone Number</label>
+                            <input type="tel" class="form-control" placeholder="+1 (555) 000-0000">
+                        </div>
+
+                        <div class="col-12">
+                            <label>I'm Interested In <span>*</span></label>
+                            <select class="form-select" required>
+                                <option value="">Select a service</option>
+                                <option>Buying a Property</option>
+                                <option>Selling a Property</option>
+                                <option>Renting a Property</option>
+                                <option>Real Estate Investment</option>
+                                <option>Commercial Property</option>
+                            </select>
+                        </div>
+
+                        <div class="col-12">
+                            <label>Your Message <span>*</span></label>
+                            <textarea class="form-control" rows="4" placeholder="Tell us about your real estate needs..." required></textarea>
+                        </div>
+
+                        <div class="col-12">
+                            <label class="agreement">
+                                <input type="checkbox">
+                                I agree to receive marketing communications and updates from EliteHomes
+                            </label>
+                        </div>
+
+                        <div class="col-12">
+                            <button type="submit" class="btn contact-submit">
+                                Send Message <i class="bi bi-send-fill"></i>
+                            </button>
+                        </div>
+
+                    </div>
+
+                    <p class="privacy-text">We respect your privacy. Your information will never be shared.</p>
+
+                </form>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+    <div class="container">
+        <div class="footer-top">
+            <h3>EliteHomes</h3>
+
+            <p>© 2025 EliteHomes. All rights reserved.</p>
+
+            <div class="footer-social">
+                <a href="#"><i class="bi bi-facebook"></i></a>
+                <a href="#"><i class="bi bi-twitter"></i></a>
+                <a href="#"><i class="bi bi-instagram"></i></a>
+                <a href="#"><i class="bi bi-linkedin"></i></a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            Made with ❤️ for finding your dream home
+        </div>
+    </div>
+</footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Services Tabs and Testimonials Slider -->
+    <script>
+        const serviceData = {
+            buying: {
+                title: "Home Buying Made Simple",
+                description: "Finding your dream home should be exciting, not overwhelming. Our experienced agents guide you through every step, from the first search to the moment you receive your keys.",
+                features: [
+                    ["Personalized Property Search", "We find homes that match your lifestyle, needs, and budget."],
+                    ["Expert Guidance", "Get clear advice and support throughout the buying process."],
+                    ["Smooth Closing", "We make the final steps simple so you can enjoy your new home."]
+                ],
+                button: "Explore Buying"
+            },
+            selling: {
+                title: "Sell Your Property with Confidence",
+                description: "We help you sell your property with a clear strategy, professional marketing, and expert support from start to finish.",
+                features: [
+                    ["Property Valuation", "Understand your property's market value."],
+                    ["Professional Marketing", "Present your property to the right buyers."],
+                    ["Negotiation Support", "Get guidance through offers and closing."]
+                ],
+                button: "Explore Selling"
+            },
+            renting: {
+                title: "Find Your Perfect Rental",
+                description: "Discover comfortable homes in great locations. Our team makes finding and renting your next property easier.",
+                features: [
+                    ["Verified Properties", "Browse carefully selected rental homes."],
+                    ["Flexible Options", "Find a property that suits your needs."],
+                    ["Rental Support", "Get help throughout the rental process."]
+                ],
+                button: "Explore Renting"
+            },
+            investing: {
+                title: "Smarter Real Estate Investments",
+                description: "Explore property opportunities with professional guidance and useful market insights.",
+                features: [
+                    ["Market Research", "Understand locations and market trends."],
+                    ["Investment Planning", "Compare opportunities and potential returns."],
+                    ["Ongoing Guidance", "Make informed decisions with expert support."]
+                ],
+                button: "Explore Investing"
+            },
+            commercial: {
+                title: "Commercial Spaces for Your Business",
+                description: "Find the right commercial property for your business, from offices to retail and industrial spaces.",
+                features: [
+                    ["Office Spaces", "Explore professional spaces for your team."],
+                    ["Retail Locations", "Find locations that suit your business."],
+                    ["Expert Assistance", "Get support during your property search."]
+                ],
+                button: "Explore Commercial"
+            }
+        };
+
+        const serviceTabs = document.querySelectorAll(".service-tab");
+
+        serviceTabs.forEach(function(tab) {
+            tab.addEventListener("click", function() {
+                const selectedService = this.dataset.service;
+                const data = serviceData[selectedService];
+
+                serviceTabs.forEach(function(item) {
+                    item.classList.remove("active");
+                    item.setAttribute("aria-selected", "false");
+                });
+
+                this.classList.add("active");
+                this.setAttribute("aria-selected", "true");
+
+                document.getElementById("serviceTitle").textContent = data.title;
+                document.getElementById("serviceDescription").textContent = data.description;
+                document.getElementById("featureOneTitle").textContent = data.features[0][0];
+                document.getElementById("featureOneText").textContent = data.features[0][1];
+                document.getElementById("featureTwoTitle").textContent = data.features[1][0];
+                document.getElementById("featureTwoText").textContent = data.features[1][1];
+                document.getElementById("featureThreeTitle").textContent = data.features[2][0];
+                document.getElementById("featureThreeText").textContent = data.features[2][1];
+                document.querySelector(".service-copy .main-btn").innerHTML =
+                    data.button + ' <i class="bi bi-arrow-right"></i>';
+            });
+        });
+
+       const reviews = [
+    {
+        text: '"EliteHomes made our home buying experience absolutely seamless. Their team helped us find the perfect family home."',
+        name: "Jennifer & Mark Thompson",
+        role: "Beverly Hills Homeowners",
+        image: "images/avatar-1.jpg",
+        initials: "JT"
+    },
+    {
+        text: '"As first-time investors, we were nervous. The EliteHomes investment team provided incredible guidance."',
+        name: "David Rodriguez",
+        role: "Real Estate Investor",
+        image: "",
+        initials: "DR"
+    },
+    {
+        text: '"Selling our penthouse was stress-free thanks to EliteHomes. Their professional team made all the difference."',
+        name: "Amanda Chen",
+        role: "Manhattan Seller",
+        image: "images/avatar-3.jpg",
+        initials: "AC"
+    },
+    {
+        text: '"EliteHomes found us the perfect building for our company. They handled everything professionally."',
+        name: "Michael Foster",
+        role: "CEO, TechStart Inc.",
+        image: "",
+        initials: "MF"
+    }
+];
+
+        let currentReview = 0;
+
+        function showReview(index) {
+            currentReview = (index + reviews.length) % reviews.length;
+            const review = reviews[currentReview];
+
+            document.getElementById("reviewText").textContent = review.text;
+            document.getElementById("reviewerName").textContent = review.name;
+            document.getElementById("reviewerRole").textContent = review.role;
+           const reviewerImage = document.getElementById("reviewerImage");
+const reviewerInitials = document.getElementById("reviewerInitials");
+
+if (review.image) {
+    reviewerImage.src = review.image;
+    reviewerImage.style.display = "block";
+    reviewerInitials.style.display = "none";
+} else {
+    reviewerImage.style.display = "none";
+    reviewerInitials.textContent = review.initials;
+    reviewerInitials.style.display = "flex";
+}
+
+            document.querySelectorAll(".review-dot").forEach(function(dot, i) {
+                dot.classList.toggle("active", i === currentReview);
+            });
+        }
+
+        document.getElementById("previousReview").addEventListener("click", function() {
+            showReview(currentReview - 1);
+        });
+
+        document.getElementById("nextReview").addEventListener("click", function() {
+            showReview(currentReview + 1);
+        });
+
+        document.querySelectorAll(".review-dot").forEach(function(dot, index) {
+            dot.addEventListener("click", function() {
+                showReview(index);
+            });
+        });
+    </script>
+
+</body>
+</html>
